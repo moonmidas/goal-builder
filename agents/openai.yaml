@@ -1,0 +1,4 @@
+display_name: Goal Builder
+short_description: Turn broad objectives into measurable Codex goal loops.
+default_prompt: Turn this objective into a clear Codex goal with a stop condition, constraints, feedback loop, tracking files, and a ready-to-run /goal prompt.
+
